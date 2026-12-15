@@ -1,24 +1,16 @@
 <div align="center">
 
-<h1>🎵 ESP32-S3 Spotify Lyric Display 📟</h1>
+# 🎵 ESP32-S3 Spotify Lyric Display 📟
 
-<p><strong>Sistem Tampilan Pemutar Spotify Real-Time Berbasis Mikrokontroler (ESP32-S3) dengan Gelombang Ambient Dinamis, Lirik Sinkron Multibahasa, dan Notifikasi Toast</strong></p>
+**Sistem Tampilan Pemutar Spotify Real-Time Berbasis Mikrokontroler (ESP32-S3) dengan Gelombang Ambient Dinamis, Lirik Sinkron Multibahasa, dan Notifikasi Toast**
 
-<p>
-  <img src="https://img.shields.io/badge/VERSION-3.0.0-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Version" />
-  <img src="https://img.shields.io/badge/MCU-ESP32--S3%20N16R8-1E293B?style=for-the-badge&logo=espressif&logoColor=white" alt="MCU" />
-  <img src="https://img.shields.io/badge/BRIDGE-PYTHON%20WINRT-0EA5E9?style=for-the-badge&logo=python&logoColor=white" alt="Bridge" />
-  <img src="https://img.shields.io/badge/UI%20ENGINE-LVGL%20v8-8B5CF6?style=for-the-badge" alt="UI Engine" />
-  <img src="https://img.shields.io/badge/LYRICS%20API-LRCLIB-F59E0B?style=for-the-badge" alt="Lyrics API" />
-</p>
+![Version](https://img.shields.io/badge/VERSION-3.0.0-1DB954?style=for-the-badge&logo=spotify&logoColor=white)
+![MCU](https://img.shields.io/badge/MCU-ESP32--S3%20N16R8-1E293B?style=for-the-badge&logo=espressif&logoColor=white)
+![Bridge](https://img.shields.io/badge/BRIDGE-PYTHON%20WINRT-0EA5E9?style=for-the-badge&logo=python&logoColor=white)
+![UI Engine](https://img.shields.io/badge/UI%20ENGINE-LVGL%20v8-8B5CF6?style=for-the-badge)
+![Lyrics](https://img.shields.io/badge/LYRICS%20API-LRCLIB-F59E0B?style=for-the-badge)
 
-<p>
-  <a href="#-fitur-utama-v30">✨ Fitur</a> •
-  <a href="#-arsitektur-sistem--hardware">🔌 Arsitektur</a> •
-  <a href="#-panduan-instalasi">🔧 Instalasi</a> •
-  <a href="#-cara-pakai">🚀 Cara Pakai</a> •
-  <a href="#-roadmap-pengembangan">📌 Roadmap</a>
-</p>
+[✨ Fitur](#-fitur-utama-v30) • [🔌 Arsitektur](#-arsitektur-sistem--hardware) • [⚙️ Instalasi](#️-panduan-instalasi) • [🚀 Cara Pakai](#-cara-mengaktifkan--mengoperasikan) • [🗺️ Roadmap](#️-roadmap-pengembangan)
 
 </div>
 
@@ -86,7 +78,7 @@ esp32-spotify-lyric-display/
 
 ---
 
-## 🔧 Panduan Instalasi
+## ⚙️ Panduan Instalasi
 
 ### 📋 Prasyarat
 
@@ -119,7 +111,7 @@ pip install -r requirements.txt
 
 ---
 
-## 🚀 Cara Pakai
+## 🚀 Cara Mengaktifkan & Mengoperasikan
 
 1. Hubungkan **ESP32-S3** ke port USB laptop/PC (pastikan Arduino Serial Monitor dalam keadaan tertutup agar port `COM` tidak terkunci).
 2. Buka aplikasi **Spotify Desktop** di Windows dan putar lagu apa saja.
@@ -135,7 +127,7 @@ python spotify_bridge.py
 
 ---
 
-## 📌 Roadmap Pengembangan
+## 🗺️ Roadmap Pengembangan
 
 - [x] **v1.0** — Integrasi dasar ESP32-S3 + ST7789 (LVGL v8), transfer sampul album RGB565, dan progres durasi lagu.
 - [x] **v2.0** — Latar belakang *Ambient Wave* dinamis, logo Spotify *anti-aliased*, dan lirik karaoke sinkron dari LRCLIB.
